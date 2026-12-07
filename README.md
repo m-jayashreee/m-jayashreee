@@ -8,7 +8,7 @@
 </p>
 
 I build **end-to-end ML systems**: training models efficiently across GPUs, wrapping them in production-ready services, and putting them in front of real people, whether that's a student, a clinician or an avatar in VR.
-I care about the whole path from **data to model to deployment**, and about making AI **fast, reliable and genuinely useful**.
+I care about the whole path from **data to model to deployment**, and about making AI **fast, reliable and useful**.
 
 🎓 M.S. Information Systems @ **Northeastern University**, Boston (graduating Dec 2026) · B.Tech CSE @ **VIT**
 
